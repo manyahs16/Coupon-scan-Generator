@@ -1,0 +1,637 @@
+{
+    "b40d3c96-778f-4d3b-90b3-0e4e41e9f7a2": {
+        "id": "b40d3c96-778f-4d3b-90b3-0e4e41e9f7a2",
+        "discount": "20%",
+        "valid_until": "2025-06-30",
+        "cafe_name": "Cafe Aroma",
+        "used": false
+    },
+    "d25a7b3f-667a-45f5-8a2d-b930dc4f8bb9": {
+        "id": "d25a7b3f-667a-45f5-8a2d-b930dc4f8bb9",
+        "discount": "Free Coffee",
+        "valid_until": "2025-05-31",
+        "cafe_name": "Brew & Bean",
+        "used": true
+    },
+    "c0e04d47-4e33-43ea-889d-dd00b6cdb685": {
+        "id": "c0e04d47-4e33-43ea-889d-dd00b6cdb685",
+        "discount": "10",
+        "valid_until": "2025-05-29",
+        "cafe_name": "ssit",
+        "used": false
+    },
+    "8d750f40-e777-4f28-a787-259d78ff4819": {
+        "id": "8d750f40-e777-4f28-a787-259d78ff4819",
+        "discount": "10",
+        "valid_until": "2025-05-29",
+        "cafe_name": "ssit",
+        "used": false
+    },
+    "8387b6fd-39e8-4e09-9919-521291b206ec": {
+        "id": "8387b6fd-39e8-4e09-9919-521291b206ec",
+        "discount": "10",
+        "valid_until": "2025-05-30",
+        "cafe_name": "manya",
+        "used": true
+    },
+    "30226aa2-47f0-45f1-91cc-f99fdf9eba60": {
+        "id": "30226aa2-47f0-45f1-91cc-f99fdf9eba60",
+        "discount": "10",
+        "valid_until": "2025-05-29",
+        "cafe_name": "manya",
+        "used": false
+    },
+    "1d1e9845-9a10-4150-9959-6a86b97859bc": {
+        "id": "1d1e9845-9a10-4150-9959-6a86b97859bc",
+        "discount": "10",
+        "valid_until": "2025-05-29 23:59",
+        "cafe_name": "dhanya",
+        "used": true
+    },
+    "d7cc54c3-873c-4df2-a884-5facc4cc7607": {
+        "id": "d7cc54c3-873c-4df2-a884-5facc4cc7607",
+        "discount": "10",
+        "valid_until": "2025-05-30 23:59",
+        "cafe_name": "ssit",
+        "used": false
+    },
+    "b997e3d5-788b-453e-bdf5-c4f36e4f5550": {
+        "id": "b997e3d5-788b-453e-bdf5-c4f36e4f5550",
+        "discount": "10",
+        "valid_until": "2025-05-30 23:59",
+        "cafe_name": "ssit",
+        "used": true
+    },
+    "7a263103-5d1e-4f5a-947f-de339c365e77": {
+        "id": "7a263103-5d1e-4f5a-947f-de339c365e77",
+        "discount": "29",
+        "valid_until": "2025-05-31 23:59",
+        "cafe_name": "SSIT",
+        "used": false
+    },
+    "432f408d-7a6b-4b9f-9ee1-842a80beb336": {
+        "id": "432f408d-7a6b-4b9f-9ee1-842a80beb336",
+        "discount": "29",
+        "valid_until": "2025-05-31 23:59",
+        "cafe_name": "SSIT",
+        "used": false
+    },
+    "d136e832-8585-47f3-a9dd-1aca283190a6": {
+        "id": "d136e832-8585-47f3-a9dd-1aca283190a6",
+        "discount": "10",
+        "valid_until": "2025-05-31 23:59",
+        "cafe_name": "SSIT",
+        "used": false
+    },
+    "a4e7dee0-98e4-4e20-832f-39ffae81a7e8": {
+        "id": "a4e7dee0-98e4-4e20-832f-39ffae81a7e8",
+        "discount": "10",
+        "valid_until": "2025-05-31 23:59",
+        "cafe_name": "ssit",
+        "used": false
+    },
+    "668ede8c-f9cf-404c-af55-e05966c09f44": {
+        "id": "668ede8c-f9cf-404c-af55-e05966c09f44",
+        "discount": "10",
+        "valid_until": "2025-05-31 23:59",
+        "cafe_name": "ssit",
+        "used": false
+    },
+    "4d6483a2-c112-4e81-aacc-9fc8339afafc": {
+        "id": "4d6483a2-c112-4e81-aacc-9fc8339afafc",
+        "discount": "22",
+        "valid_until": "2025-06-01 23:59",
+        "cafe_name": "a",
+        "used": false
+    },
+    "fa207620-d84b-4d73-9730-a4ab038e8b6c": {
+        "id": "fa207620-d84b-4d73-9730-a4ab038e8b6c",
+        "discount": "10",
+        "valid_until": "2025-06-03 23:59",
+        "cafe_name": "SSIT",
+        "used": false
+    },
+    "c4f444fc-34c6-470b-ba8f-5f4030312aad": {
+        "id": "c4f444fc-34c6-470b-ba8f-5f4030312aad",
+        "discount": "10",
+        "valid_until": "2025-06-03 23:59",
+        "cafe_name": "SSIT",
+        "used": false
+    },
+    "3ddb7eac-7b08-4697-8d52-51bacdf2955f": {
+        "id": "3ddb7eac-7b08-4697-8d52-51bacdf2955f",
+        "discount": "22",
+        "valid_until": "2025-07-14 23:59",
+        "cafe_name": "D",
+        "used": false
+    },
+    "ff587457-ac4b-472d-9423-0650d5f3dad5": {
+        "id": "ff587457-ac4b-472d-9423-0650d5f3dad5",
+        "discount": "10",
+        "valid_until": "2025-07-01 23:59",
+        "cafe_name": "ssit",
+        "used": false
+    },
+    "d0b4ba27-78b1-4be2-abc7-eb91f5918ffc": {
+        "id": "d0b4ba27-78b1-4be2-abc7-eb91f5918ffc",
+        "discount": "10",
+        "valid_until": "2025-07-01 23:59",
+        "cafe_name": "ssit",
+        "used": false
+    },
+    "23d5157d-ecc0-4260-82d6-3ca78b27197d": {
+        "id": "23d5157d-ecc0-4260-82d6-3ca78b27197d",
+        "discount": "10",
+        "valid_until": "2025-06-05 23:59",
+        "cafe_name": "ssit",
+        "used": false
+    },
+    "426260f9-e0b2-4dac-8072-e324808c21aa": {
+        "id": "426260f9-e0b2-4dac-8072-e324808c21aa",
+        "discount": "10",
+        "valid_until": "2025-06-05 23:59",
+        "cafe_name": "ssit",
+        "used": false
+    },
+    "625c256b-da19-4fdb-a083-7707742161db": {
+        "id": "625c256b-da19-4fdb-a083-7707742161db",
+        "discount": "10",
+        "valid_until": "2025-07-16 23:59",
+        "cafe_name": "ssit",
+        "used": false
+    },
+    "9dd51031-f18a-4ae0-b4cf-f352e92d1054": {
+        "id": "9dd51031-f18a-4ae0-b4cf-f352e92d1054",
+        "discount": "12",
+        "valid_until": "2025-05-30 23:59",
+        "cafe_name": "m",
+        "used": true
+    },
+    "a8900033-d132-4033-9b36-5c7e2cd3f029": {
+        "id": "a8900033-d132-4033-9b36-5c7e2cd3f029",
+        "discount": "12",
+        "valid_until": "2025-05-05 23:59",
+        "cafe_name": "ssit",
+        "used": false
+    },
+    "04e7dbd9-adfa-4678-a592-51b880646f8d": {
+        "id": "04e7dbd9-adfa-4678-a592-51b880646f8d",
+        "discount": "12",
+        "valid_until": "2025-05-05 23:59",
+        "cafe_name": "ssit",
+        "used": false
+    },
+    "7e037816-d65b-4448-b100-b2102c7d845c": {
+        "id": "7e037816-d65b-4448-b100-b2102c7d845c",
+        "discount": "10",
+        "valid_until": "2025-06-01 23:59",
+        "cafe_name": "ssit",
+        "used": false,
+        "menu_items": [
+            {
+                "item": "Coffee",
+                "price": 60
+            },
+            {
+                "item": "Tea",
+                "price": 40
+            }
+        ],
+        "feedback": [
+            {
+                "timestamp": "2025-05-30 12:11:04",
+                "rating": 5,
+                "comment": "good"
+            }
+        ]
+    },
+    "6b011fb8-f621-4c30-b34a-744380e05940": {
+        "id": "6b011fb8-f621-4c30-b34a-744380e05940",
+        "discount": "10",
+        "valid_until": "2025-06-01 23:59",
+        "cafe_name": "ssit",
+        "used": true,
+        "menu_items": [
+            {
+                "item": "Coffee",
+                "price": 60
+            },
+            {
+                "item": "Tea",
+                "price": 40
+            }
+        ],
+        "feedback": [
+            {
+                "timestamp": "2025-05-30 12:11:27",
+                "rating": 5,
+                "comment": "good"
+            }
+        ]
+    },
+    "d717a188-cb3e-4870-86ff-9b92ffcbe445": {
+        "id": "d717a188-cb3e-4870-86ff-9b92ffcbe445",
+        "discount": "10",
+        "valid_until": "2025-06-01 23:59",
+        "cafe_name": "ssit",
+        "used": false,
+        "menu_items": [
+            {
+                "item": "Coffee",
+                "price": 60
+            },
+            {
+                "item": "Tea",
+                "price": 40
+            }
+        ],
+        "feedback": [
+            {
+                "timestamp": "2025-05-30 12:14:40",
+                "rating": 5,
+                "comment": "good"
+            }
+        ]
+    },
+    "5c22fd7b-40f5-45f9-a209-d3b9f4edb90f": {
+        "id": "5c22fd7b-40f5-45f9-a209-d3b9f4edb90f",
+        "discount_percent": 10.0,
+        "valid_until": "2025-06-01 23:59",
+        "cafe_name": "ssit",
+        "used": true,
+        "menu_items": [
+            {
+                "item": "Coffee",
+                "price": 60
+            },
+            {
+                "item": "Tea",
+                "price": 40
+            }
+        ],
+        "total_price": 100,
+        "price_after_discount": 90.0,
+        "feedback": [
+            {
+                "timestamp": "2025-05-30 12:19:52",
+                "rating": 5,
+                "comment": "good"
+            }
+        ]
+    },
+    "c91361dc-6aaf-4589-b440-3fa17af72434": {
+        "id": "c91361dc-6aaf-4589-b440-3fa17af72434",
+        "discount_percent": 20.0,
+        "valid_until": "2025-06-17 23:59",
+        "cafe_name": "ssit",
+        "used": true,
+        "menu_items": [
+            {
+                "item": "Coffee",
+                "price": 60
+            },
+            {
+                "item": "Tea",
+                "price": 40
+            }
+        ],
+        "total_price": 100,
+        "price_after_discount": 80.0,
+        "feedback": [
+            {
+                "timestamp": "2025-05-30 12:33:58",
+                "rating": 5,
+                "comment": "good"
+            },
+            {
+                "timestamp": "2025-05-30 12:34:05",
+                "rating": 5,
+                "comment": "good"
+            }
+        ]
+    },
+    "bcc12632-5959-46c3-9256-cdc659182699": {
+        "id": "bcc12632-5959-46c3-9256-cdc659182699",
+        "discount_percent": 10.0,
+        "valid_until": "2025-05-30 23:59",
+        "cafe_name": "ssit",
+        "used": true,
+        "menu_items": [
+            {
+                "item": "Coffee",
+                "price": 60
+            },
+            {
+                "item": "Tea",
+                "price": 40
+            }
+        ],
+        "total_price": 100,
+        "price_after_discount": 90.0,
+        "feedback": [
+            {
+                "timestamp": "2025-05-30 15:09:23",
+                "rating": 5,
+                "comment": "good"
+            }
+        ]
+    },
+    "04a8af50-3983-4b3c-9fb9-3a2a4acea7fb": {
+        "id": "04a8af50-3983-4b3c-9fb9-3a2a4acea7fb",
+        "discount_percent": 10.0,
+        "valid_until": "2025-06-01 23:59",
+        "cafe_name": "coffee square",
+        "used": true,
+        "menu_items": [
+            {
+                "item": "Tea",
+                "price": 40
+            },
+            {
+                "item": "Cake",
+                "price": 70
+            },
+            {
+                "item": "Smoothie",
+                "price": 120
+            }
+        ],
+        "total_price": 230,
+        "price_after_discount": 207.0,
+        "feedback": [
+            {
+                "timestamp": "2025-05-31 08:27:11",
+                "rating": 5,
+                "comment": "its good to shop here"
+            }
+        ]
+    },
+    "39398747-09a6-497c-94b6-ad83b8a65b58": {
+        "id": "39398747-09a6-497c-94b6-ad83b8a65b58",
+        "discount_percent": 10.0,
+        "valid_until": "2025-06-02 23:59",
+        "cafe_name": "ssit",
+        "used": true,
+        "menu_items": [
+            {
+                "item": "Coffee",
+                "price": 60
+            },
+            {
+                "item": "Tea",
+                "price": 40
+            }
+        ],
+        "total_price": 100,
+        "price_after_discount": 90.0,
+        "feedback": [
+            {
+                "timestamp": "2025-05-31 10:07:45",
+                "rating": 5,
+                "comment": "good"
+            }
+        ]
+    },
+    "f814a530-2eeb-40c4-8f62-849e756ead2a": {
+        "id": "f814a530-2eeb-40c4-8f62-849e756ead2a",
+        "discount_percent": 10.0,
+        "valid_until": "2025-06-02 23:59",
+        "cafe_name": "ssit",
+        "used": true,
+        "menu_items": [
+            {
+                "item": "Coffee",
+                "price": 60
+            },
+            {
+                "item": "Tea",
+                "price": 40
+            },
+            {
+                "item": "Sandwich",
+                "price": 90
+            }
+        ],
+        "total_price": 190,
+        "price_after_discount": 171.0,
+        "feedback": [
+            {
+                "timestamp": "2025-05-31 11:50:59",
+                "rating": 4,
+                "comment": "good"
+            }
+        ]
+    },
+    "d61e0269-ef2f-406d-8779-8956e941bb56": {
+        "id": "d61e0269-ef2f-406d-8779-8956e941bb56",
+        "discount_percent": 10.0,
+        "valid_until": "2025-07-07 23:59",
+        "cafe_name": "ssit",
+        "used": true,
+        "menu_items": [
+            {
+                "item": "Coffee",
+                "price": 60
+            },
+            {
+                "item": "Tea",
+                "price": 40
+            }
+        ],
+        "total_price": 100,
+        "price_after_discount": 90.0,
+        "feedback": [
+            {
+                "timestamp": "2025-07-07 11:43:44",
+                "rating": 5,
+                "comment": "good"
+            }
+        ]
+    },
+    "2dfac2a1-d5a8-453f-a234-0cc74db5b825": {
+        "id": "2dfac2a1-d5a8-453f-a234-0cc74db5b825",
+        "discount_percent": 1.0,
+        "valid_until": "2024-07-09 23:59",
+        "cafe_name": "ssit",
+        "used": false,
+        "menu_items": [
+            {
+                "item": "Coffee",
+                "price": 60
+            }
+        ],
+        "total_price": 60,
+        "price_after_discount": 59.4,
+        "feedback": [
+            {
+                "timestamp": "2025-07-08 15:26:43",
+                "rating": 5,
+                "comment": "good"
+            }
+        ]
+    },
+    "8050965e-c7b3-4f0e-89c6-4833c56d1148": {
+        "id": "8050965e-c7b3-4f0e-89c6-4833c56d1148",
+        "discount_percent": 1.0,
+        "valid_until": "2025-07-12 23:59",
+        "cafe_name": "ssit",
+        "used": true,
+        "menu_items": [
+            {
+                "item": "Tea",
+                "price": 40
+            }
+        ],
+        "total_price": 40,
+        "price_after_discount": 39.6,
+        "feedback": [
+            {
+                "timestamp": "2025-07-08 15:30:37",
+                "rating": 5,
+                "comment": "good"
+            }
+        ]
+    },
+    "1b0860cf-ed1e-4b77-8e72-3e3cb33b7208": {
+        "id": "1b0860cf-ed1e-4b77-8e72-3e3cb33b7208",
+        "discount_percent": 10.0,
+        "valid_until": "2025-07-09 23:59",
+        "cafe_name": "ssit",
+        "used": true,
+        "menu_items": [
+            {
+                "item": "Coffee",
+                "price": 60
+            },
+            {
+                "item": "Tea",
+                "price": 40
+            },
+            {
+                "item": "Sandwich",
+                "price": 90
+            }
+        ],
+        "total_price": 190,
+        "price_after_discount": 171.0,
+        "feedback": [
+            {
+                "timestamp": "2025-07-09 12:12:41",
+                "rating": 3,
+                "comment": "good"
+            }
+        ]
+    },
+    "ac89f585-afaf-4be7-9ac9-33833e5f7f47": {
+        "id": "ac89f585-afaf-4be7-9ac9-33833e5f7f47",
+        "discount_percent": 20.0,
+        "valid_until": "2025-07-10 23:59",
+        "cafe_name": "ssit",
+        "used": false,
+        "menu_items": [
+            {
+                "item": "Coffee",
+                "price": 60
+            },
+            {
+                "item": "Tea",
+                "price": 40
+            }
+        ],
+        "total_price": 100,
+        "price_after_discount": 80.0,
+        "feedback": [
+            {
+                "timestamp": "2025-07-09 12:17:43",
+                "rating": 5,
+                "comment": "good"
+            }
+        ]
+    },
+    "8c991cb2-d335-44e0-9ded-b11a3a1ab62f": {
+        "id": "8c991cb2-d335-44e0-9ded-b11a3a1ab62f",
+        "discount_percent": 10.0,
+        "valid_until": "2025-07-09 23:59",
+        "cafe_name": "ssit",
+        "used": true,
+        "menu_items": [
+            {
+                "item": "Coffee",
+                "price": 60
+            },
+            {
+                "item": "Tea",
+                "price": 40
+            },
+            {
+                "item": "Sandwich",
+                "price": 90
+            }
+        ],
+        "total_price": 190,
+        "price_after_discount": 171.0,
+        "feedback": [
+            {
+                "timestamp": "2025-07-09 13:32:46",
+                "rating": 5,
+                "comment": "good"
+            }
+        ]
+    },
+    "da4c29df-045e-480a-bf79-58ab3a34eb64": {
+        "id": "da4c29df-045e-480a-bf79-58ab3a34eb64",
+        "discount_percent": 20.0,
+        "valid_until": "2025-09-26 23:59",
+        "cafe_name": "ssit",
+        "used": true,
+        "menu_items": [
+            {
+                "item": "Tea",
+                "price": 40
+            },
+            {
+                "item": "Sandwich",
+                "price": 90
+            },
+            {
+                "item": "Cake",
+                "price": 70
+            }
+        ],
+        "total_price": 200,
+        "price_after_discount": 160.0,
+        "feedback": [
+            {
+                "timestamp": "2025-09-25 21:20:34",
+                "rating": 5,
+                "comment": "good"
+            }
+        ]
+    },
+    "15385ef0-222b-4c4a-bf90-bae657d67538": {
+        "id": "15385ef0-222b-4c4a-bf90-bae657d67538",
+        "discount_percent": 10.0,
+        "valid_until": "2026-02-12 23:59",
+        "cafe_name": "ssit",
+        "used": false,
+        "menu_items": [
+            {
+                "item": "Tea",
+                "price": 40
+            },
+            {
+                "item": "Pastry",
+                "price": 80
+            }
+        ],
+        "total_price": 120,
+        "price_after_discount": 108.0,
+        "feedback": [
+            {
+                "timestamp": "2026-04-09 10:04:16",
+                "rating": 5,
+                "comment": "hhj"
+            }
+        ]
+    }
+}
